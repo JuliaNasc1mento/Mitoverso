@@ -60,20 +60,29 @@ def url_pagina(numero):
     return url_for(request.endpoint, **argumentos)
 
 # Página inicial
-@app.route("/")
+@app.route('/')
 def index():
-    return render_template("index.html")
+    mitos_mais_acessados = Mito.query.order_by(Mito.acessos.desc(), Mito.id.asc()).limit(4).all()
+    return render_template('index.html', mitos_mais_acessados=mitos_mais_acessados)
 
 @app.route("/principal")
 def principal():
     mitos = Mito.query.order_by(Mito.id.asc()).all()
     return render_template("principal.html", mitos = mitos)
 
-@app.route("/mito/<int:mito_id>")
+
+@app.route('/mito/<int:mito_id>')
 def detalhes_mito(mito_id):
+
     mito = Mito.query.get_or_404(mito_id)
 
-    return render_template("mito.html", mito = mito)
+    mito.acessos += 1
+    db.session.commit()
+
+    return render_template(
+        'mito.html',
+        mito=mito
+    )
 
 @app.route("/cards")
 def cards():

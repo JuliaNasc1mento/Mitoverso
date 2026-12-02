@@ -33,75 +33,55 @@
     </section>
 
     <section id="mitologias" class="py-5 my-4">
-      <div class="container py-3">
-        <div class="text-center max-w-2xl mx-auto mb-5">
-          <span class="text-orange text-uppercase fw-bold tracking-wider fs-7">Explore a Mitologia</span>
-          <h2 class="display-6 fw-bold mt-1 mb-3">Mitos em Destaque</h2>
-          <p class="text-mv-muted">Mergulhe nas histórias mais icônicas da mitologia grega.</p>
+        <div class="container py-3">
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="text-orange text-uppercase fw-bold tracking-wider fs-7">Explore a Mitologia</span>
+                <h2 class="display-6 fw-bold mt-1 mb-3">Mitos em Destaque</h2>
+                <p class="text-mv-muted">Mergulhe nas histórias mais icônicas da mitologia grega.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                {% for mito in mitos_mais_acessados %}
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="mythology-card shadow-sm border border-dark">
+
+                        <img
+                            src="{{ url_for('static', filename='img/mitos/' ~ mito.imagem) }}"
+                            alt="{{ mito.titulo }}"
+                            onerror="this.onerror=null; this.src='https://placehold.co/400x500/2b093f/ff7f00?text=Grega'"
+                        >
+
+                        <div class="overlay">
+
+                            <h3 class="h4 fw-bold text-white mb-1">
+                                {{ mito.titulo }}
+                            </h3>
+
+                            <p class="text-mv-muted small mb-3">
+                                {{ mito.resumo }}
+                            </p>
+
+                            <a
+                                href="{{ url_for('detalhes_mito', mito_id=mito.id) }}"
+                                class="btn btn-sm btn-mitoverso rounded-pill align-self-start px-3"
+                            >
+                                Explorar
+                                <i class="bi bi-chevron-right ms-1"></i>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                {% endfor %}
+
+                <div class="text-center mt-5">
+                    <a href="{{url_for('principal')}}" class="btn btn-outline-mitoverso px-4 py-2 rounded-pill">Ver Todos os Mitos</a>
+                </div>
+            </div>
         </div>
-
-        <div class="row g-4">
-          <!-- Card 1 -->
-          <div class="col-md-6 col-lg-3">
-            <div class="mythology-card shadow-sm border border-dark">
-              <img src="#" 
-                   alt="Mitologia Grega"
-                   onerror="this.src='https://placehold.co/400x500/2b093f/ff7f00?text=Grega'">
-              <div class="overlay">
-                <h3 class="h4 fw-bold text-white mb-1">Mito 1</h3>
-                <p class="text-mv-muted small mb-3">texto mito 1</p>
-                <a href="{{url_for('principal')}}" class="btn btn-sm btn-mitoverso rounded-pill align-self-start px-3">Explorar <i class="bi bi-chevron-right ms-1"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 2 -->
-          <div class="col-md-6 col-lg-3">
-            <div class="mythology-card shadow-sm border border-dark">
-              <img src="#" 
-                   alt="Mitologia Grega"
-                   onerror="this.src='https://placehold.co/400x500/2b093f/ff7f00?text=Grega'">
-              <div class="overlay">
-                <h3 class="h4 fw-bold text-white mb-1">Mito 2</h3>
-                <p class="text-mv-muted small mb-3">texto mito 2</p>
-                <a href="{{url_for('principal')}}" class="btn btn-sm btn-mitoverso rounded-pill align-self-start px-3">Explorar <i class="bi bi-chevron-right ms-1"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="col-md-6 col-lg-3">
-            <div class="mythology-card shadow-sm border border-dark">
-              <img src="#" 
-                   alt="Mitologia Grega"
-                   onerror="this.src='https://placehold.co/400x500/2b093f/ff7f00?text=Grega'">
-              <div class="overlay">
-                <h3 class="h4 fw-bold text-white mb-1">Mito 3</h3>
-                <p class="text-mv-muted small mb-3">texto mito 3</p>
-                <a href="{{url_for('principal')}}" class="btn btn-sm btn-mitoverso rounded-pill align-self-start px-3">Explorar <i class="bi bi-chevron-right ms-1"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="col-md-6 col-lg-3">
-            <div class="mythology-card shadow-sm border border-dark">
-              <img src="#" 
-                   alt="Mitologia Grega"
-                   onerror="this.src='https://placehold.co/400x500/2b093f/ff7f00?text=Grega'">
-              <div class="overlay">
-                <h3 class="h4 fw-bold text-white mb-1">Mito 4</h3>
-                <p class="text-mv-muted small mb-3">texto mito 4</p>
-                <a href="{{url_for('principal')}}" class="btn btn-sm btn-mitoverso rounded-pill align-self-start px-3">Explorar <i class="bi bi-chevron-right ms-1"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="text-center mt-5">
-            <a href="{{url_for('principal')}}" class="btn btn-outline-mitoverso px-4 py-2 rounded-pill">Ver Todos os Mitos</a>
-        </div>
-      </div>
     </section>
 
     <section id="recursos" class="py-5 bg-mitoverso-gradient">
