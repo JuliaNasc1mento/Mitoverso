@@ -1,7 +1,6 @@
 from datetime import datetime, timezone
 from app import db
 
-
 class Pergunta(db.Model):
     __tablename__ = "pergunta"
 
