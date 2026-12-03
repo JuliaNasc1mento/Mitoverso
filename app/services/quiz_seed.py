@@ -3,6 +3,7 @@ from app.models.quiz import Pergunta
 
 # (nível, enunciado, A, B, C, D, correta, explicação)
 # Perguntas de exemplo: troque/adicione as suas aqui e rode "flask quiz seed" de novo.
+PERGUNTAS = [
     # ---------- Nível 1: Fácil ----------
     (1, "Quem era o rei dos deuses do Olimpo?",
         "Poseidon", "Zeus", "Hades", "Apolo", "B",
@@ -69,7 +70,7 @@ from app.models.quiz import Pergunta
         "Briareu, Coto e Giges, os Hecatônquiros, tinham cem braços e cinquenta cabeças."),
     (4, "Quem é a Titânide da memória e mãe das nove Musas?",
         "Têmis", "Reia", "Febe", "Mnemósine", "D",
-        "Mnemósine teve as nove Musas com Zeus."),
+        "Mnemósine teve as nove Musas com Zeus.")
 ]
 
 
@@ -77,6 +78,7 @@ def cadastrar_perguntas_iniciais():
     # Só cadastra o que ainda não existe, então pode rodar mais de uma vez
     novas = 0
 
+    for nivel, enunciado, a, b, c, d, correta, explicacao in PERGUNTAS:
         ja_existe = db.session.scalar(db.select(Pergunta).filter_by(enunciado = enunciado))
         if ja_existe:
             continue
