@@ -28,46 +28,51 @@
     <section class="py-5 bg-mitoverso-dark">
         <div class="container py-2">
             <div class="row g-4">
-                {% for mito in mitos %}
+
+                {% for personagem in personagens %}
 
                 <div class="col-md-6 col-lg-3">
                     <div class="card bg-mitoverso-card text-white border-purple h-100 shadow-sm myth-card overflow-hidden">
-                        {% if mito.imagem %}
+
+                        {% if personagem.imagem %}
                         <div class="position-relative overflow-hidden bg-dark">
-                            <img src="{{ url_for('static', filename=mito.imagem) }}"
+                            <img src="{{ url_for('static', filename=personagem.imagem) }}"
                                 class="card-img-top w-100"
-                                alt="{{ mito.titulo }}"
+                                alt="{{ personagem.nome }}"
                                 style="height: 200px; object-fit: cover; object-position: center 20%; image-rendering: -webkit-optimize-contrast; image-rendering: crisp-edges;">
                         </div>
                         {% endif %}
 
                         <div class="card-body p-4 d-flex flex-column justify-content-between">
                             <div>
-                                <div class="d-flex justify-content-between align-items-center mb-3">
-                                    <span class="text-muted-custom small text-end text">
-                                        #{{ "%02d" | format(loop.index) }}
-                                    </span>
-                                </div>
 
-                                <h3 class="h5 fw-bold mb-2">{{ mito.titulo }}</h3>
-                                <p class="text-muted-custom small mb-4">{{ mito.resumo }}</p>
+                                <h3 class="h5 fw-bold mb-2">{{ personagem.nome }}</h3>
+
+                                <p class="text-muted-custom small mb-4">
+                                    {{ personagem.descricao }}
+                                </p>
                             </div>
 
-                            <a href="{{ url_for('detalhes_mito', mito_id=mito.id) }}" class="btn btn-outline-orange btn-sm w-100">
+                            <a href="{{ url_for('detalhes_personagem', personagem_id=personagem.id) }}"
+                                class="btn btn-outline-orange btn-sm w-100">
                                 Explorar mais
                             </a>
                         </div>
+
                     </div>
                 </div>
+
                 {% else %}
 
                 <div class="col-12 text-center py-5">
-                    <h3 class="text-white">Nenhum Primordial cadastrado</h3>
+                    <h3 class="text-white">Nenhum Deus cadastrado</h3>
+
                     <p class="text-muted-custom">
-                        Os Primordiais aparecerão aqui assim que forem adicionados ao acervo.
+                        Os Deuses aparecerão aqui assim que forem adicionados ao acervo.
                     </p>
                 </div>
                 {% endfor %}
+
             </div>
         </div>
     </section>

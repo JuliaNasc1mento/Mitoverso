@@ -5,6 +5,7 @@ from flask_migrate import Migrate
 from flask_wtf.csrf import CSRFProtect
 from flask_login import LoginManager
 from config import Config
+from flask import abort
 
 
 db = SQLAlchemy()
@@ -32,6 +33,7 @@ app.register_blueprint(perfil_bp)
 app.register_blueprint(posts_bp)
 
 from app.models.mito import Mito
+from app.models.personagem import Personagem
 
 # Filtro para mostrar "há quanto tempo" um post foi publicado
 @app.template_filter("tempo_atras")
@@ -93,30 +95,78 @@ def cards():
 def projeto():
     return render_template("projeto.html")
 
-# Rotas da pasta cards de personagens
+# Rotas dos cards de personagens
+
 @app.route("/deuses")
 def deuses():
-    return render_template("gameficacao/deusescards.html")
+    from app.services.personagem_service import buscar_por_categoria
+    personagens = buscar_por_categoria("Deuses")
+    return render_template(
+        "gameficacao/deusescards.html",
+        personagens=personagens
+    )
+
 
 @app.route("/espiritos")
 def espiritos():
-    return render_template("gameficacao/espiritoscards.html")
+    from app.services.personagem_service import buscar_por_categoria
+    personagens = buscar_por_categoria("Espíritos")
+    return render_template(
+        "gameficacao/espiritoscards.html",
+        personagens=personagens
+    )
+
 
 @app.route("/herois")
 def herois():
-    return render_template("gameficacao/heroiscards.html")
+    from app.services.personagem_service import buscar_por_categoria
+    personagens = buscar_por_categoria("Heróis")
+    return render_template(
+        "gameficacao/heroiscards.html",
+        personagens=personagens
+    )
+
 
 @app.route("/monstros")
 def monstros():
-    return render_template("gameficacao/monstroscards.html")
+    from app.services.personagem_service import buscar_por_categoria
+    personagens = buscar_por_categoria("Monstros")
+    return render_template(
+        "gameficacao/monstroscards.html",
+        personagens=personagens
+    )
+
 
 @app.route("/primordiais")
 def primordiais():
-    return render_template("gameficacao/primordiaiscards.html")
+    from app.services.personagem_service import buscar_por_categoria
+    personagens = buscar_por_categoria("Primordiais")
+    return render_template(
+        "gameficacao/primordiaiscards.html",
+        personagens=personagens
+    )
+
 
 @app.route("/titas")
 def titas():
-    return render_template("gameficacao/titascards.html")
+    from app.services.personagem_service import buscar_por_categoria
+    personagens = buscar_por_categoria("Titãs")
+    return render_template(
+        "gameficacao/titascards.html",
+        personagens=personagens
+    )
+
+@app.route("/personagem/<int:personagem_id>")
+def detalhes_personagem(personagem_id):
+    personagem = db.session.get(Personagem, personagem_id)
+
+    if personagem is None:
+        abort(404)
+
+    return render_template(
+        "gameficacao/personagens.html",
+        personagem=personagem
+    )
 
 # Modelos
 from app import models
