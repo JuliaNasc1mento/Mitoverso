@@ -1060,6 +1060,62 @@ def cadastrar_personagens():
             'categoria': 'Monstros',
             'descricao': 'Criaturas enviadas contra Laocoonte e seus filhos durante o episódio do Cavalo de Troia.',
             'imagem': 'static/img/personagens/sem-imagem.png'
+        },
+        
+        {
+            'nome': 'Alcioneu',
+            'categoria': 'Monstros',
+            'descricao': 'Gigante nascido de Gaia que enfrentou os deuses na Gigantomaquia e foi derrotado por Héracles.',
+            'imagem': 'img/personagens/alcyoneu.jpeg'
+        },
+
+        {
+            'nome': 'Aves do Estínfalo',
+            'categoria': 'Monstros',
+            'descricao': 'Aves de penas de bronze que viviam no lago Estínfalo, na Arcádia. Foram afugentadas por Héracles em um de seus doze trabalhos.',
+            'imagem': 'img/personagens/aves_do_estinfalo.jpeg'
+        },
+
+        {
+            'nome': 'Corça de Cerineia',
+            'categoria': 'Monstros',
+            'descricao': 'Corça de chifres dourados e cascos de bronze, consagrada a Ártemis, que Héracles precisou capturar viva em um de seus trabalhos.',
+            'imagem': 'img/personagens/corca_de_serineia.jpeg'
+        },
+
+        {
+            'nome': 'Crisaor',
+            'categoria': 'Monstros',
+            'descricao': 'Guerreiro gigante, filho de Poseidon e Medusa, que nasceu junto com Pégaso do sangue da Górgona após ela ser decapitada por Perseu.',
+            'imagem': 'img/personagens/crisaor.jpeg'
+        },
+
+        {
+            'nome': 'Egipan',
+            'categoria': 'Espíritos',
+            'descricao': 'Ser divino com traços de bode e de peixe que, ao lado de Hermes, ajudou Zeus a recuperar seus tendões durante o confronto com Tifão.',
+            'imagem': 'img/personagens/egipan.jpeg'
+        },
+
+        {
+            'nome': 'Elpis',
+            'categoria': 'Espíritos',
+            'descricao': 'Personificação da Esperança. Foi a única que permaneceu dentro do vaso de Pandora quando os males se espalharam pelo mundo.',
+            'imagem': 'img/personagens/elpis.jpeg'
+        },
+
+        {
+            'nome': 'Encelado',
+            'categoria': 'Monstros',
+            'descricao': 'Gigante filho de Gaia que lutou contra os deuses na Gigantomaquia. Segundo a tradição, foi soterrado sob o monte Etna, na Sicília.',
+            'imagem': 'img/personagens/encelado.jpeg'
+        },
+
+        {
+            'nome': 'Eurínome',
+            'categoria': 'Titãs',
+            'descricao': 'Oceânide, filha de Oceano e Tétis, ligada às águas primordiais. Em algumas tradições, governou o Olimpo antes de Cronos.',
+            'imagem': 'img/personagens/eurinome.jpeg'
         }
 
     ]
@@ -1091,8 +1147,8 @@ def buscar_por_categoria(categoria):
         categoria=categoria
     ).order_by(Personagem.nome.asc()).all()
 
-def atualizar_personagem(titulo, novos_dados):
-    personagem = Personagem.query.filter_by(titulo=titulo).first()
+def atualizar_personagem(nome, novos_dados):
+    personagem = Personagem.query.filter_by(nome=nome).first()
 
     if not personagem:
         return False
