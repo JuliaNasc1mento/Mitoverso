@@ -1090,3 +1090,24 @@ def buscar_por_categoria(categoria):
     return Personagem.query.filter_by(
         categoria=categoria
     ).order_by(Personagem.nome.asc()).all()
+
+def atualizar_personagem(titulo, novos_dados):
+    personagem = Personagem.query.filter_by(titulo=titulo).first()
+
+    if not personagem:
+        return False
+
+    campos_permitidos = [
+        "nome",
+        "categoria",
+        "descricao",
+        "imagem",
+    ]
+
+    for campo, valor in novos_dados.items():
+        if campo in campos_permitidos:
+            setattr(personagem, campo, valor)
+
+    db.session.commit()
+
+    return True
