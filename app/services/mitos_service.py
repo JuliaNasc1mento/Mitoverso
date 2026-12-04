@@ -333,3 +333,26 @@ def cadastrar_mitos():
             db.session.add(mito)
 
     db.session.commit()
+
+def atualizar_mito(titulo, novos_dados):
+    mito = Mito.query.filter_by(titulo=titulo).first()
+
+    if not mito:
+        return False
+
+    campos_permitidos = [
+        "titulo",
+        "resumo",
+        "conteudo",
+        "imagem",
+        "audio",
+        "acessos"
+    ]
+
+    for campo, valor in novos_dados.items():
+        if campo in campos_permitidos:
+            setattr(mito, campo, valor)
+
+    db.session.commit()
+
+    return True
