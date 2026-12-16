@@ -19,7 +19,7 @@
             <div class="container">
                 
                 <!-- Logo -->
-                <a class="navbar-brand d-flex align-items-center p-0" href="{{url_for('principal')}}">
+                <a class="navbar-brand d-flex align-items-center p-0" href="{{url_for('paginas.principal')}}">
                     <div class="logo-container-header me-2">
                         <img src="{{url_for('static', filename='img/img002_logo_extendida.png')}}" alt="Logo extendida Mitoverso" class="logo-header">
                     </div>
@@ -34,13 +34,13 @@
                 <div class="collapse navbar-collapse" id="navbarMitoverso">
                     <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
                         <li class="nav-item">
-                            <a class="nav-link" aria-current="page" href="{{url_for('index')}}">Início</a>
+                            <a class="nav-link" aria-current="page" href="{{url_for('paginas.index')}}">Início</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="{{url_for('principal')}}">Mitos</a>
+                            <a class="nav-link" href="{{url_for('paginas.principal')}}">Mitos</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="{{url_for('cards')}}">Panteão</a>
+                            <a class="nav-link" href="{{url_for('paginas.cards')}}">Panteão</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="{{ url_for('quiz.index') }}">Quiz</a>
@@ -49,7 +49,7 @@
                             <a class="nav-link" href="{{url_for('posts.feed')}}">Fórum</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="{{url_for('projeto')}}">Saiba mais</a>
+                            <a class="nav-link" href="{{url_for('paginas.projeto')}}">Saiba mais</a>
                         </li>
                     </ul>
 
@@ -89,7 +89,7 @@
                             </div>
                         {% else %}
                             <a href="{{url_for('autenticacao.login')}}" class="btn btn-outline-light btn-sm px-3 py-2 border-0 text-light fw-medium text-orange">Entrar</a>
-                            <a href="{{url_for('principal')}}" class="btn btn-mitoverso btn-sm px-4 py-2 shadow-sm rounded-pill">Começar</a>
+                            <a href="{{url_for('paginas.principal')}}" class="btn btn-mitoverso btn-sm px-4 py-2 shadow-sm rounded-pill">Começar</a>
                         {% endif %}
                     </div>
                 </div>
@@ -107,7 +107,7 @@
         <div class="container">
             <div class="row g-4 mb-5">
                 <div class="col-lg-5 col-md-6">
-                    <a class="navbar-brand d-inline-block mb-3 p-0" href="{{url_for('principal')}}">
+                    <a class="navbar-brand d-inline-block mb-3 p-0" href="{{url_for('paginas.principal')}}">
                         <div class="logo-container-footer">
                             <img src="{{url_for('static', filename='img/img002_logo_extendida.png')}}" alt="Logo Mitoverso" class="logo-footer">
                         </div>
@@ -125,20 +125,20 @@
                 <div class="col-lg-2 col-md-6">
                     <h5 class="text-white fw-bold mb-3 fs-6 text-uppercase">Navegação</h5>
                     <ul class="list-unstyled text-mv-muted small d-flex flex-column gap-2 mb-0">
-                        <li><a href="{{url_for('index')}}" class="text-decoration-none text-mv-muted">Início</a></li>
-                        <li><a href="{{url_for('principal')}}" class="text-decoration-none text-mv-muted">Estude</a></li>
-                        <li><a href="{{url_for('cards')}}" class="text-decoration-none text-mv-muted">Panteão</a></li>
-                        <li><a href="{{url_for('projeto')}}" class="text-decoration-none text-mv-muted">Saiba mais</a></li>
+                        <li><a href="{{url_for('paginas.index')}}" class="text-decoration-none text-mv-muted">Início</a></li>
+                        <li><a href="{{url_for('paginas.principal')}}" class="text-decoration-none text-mv-muted">Estude</a></li>
+                        <li><a href="{{url_for('paginas.cards')}}" class="text-decoration-none text-mv-muted">Panteão</a></li>
+                        <li><a href="{{url_for('paginas.projeto')}}" class="text-decoration-none text-mv-muted">Saiba mais</a></li>
                     </ul>
                 </div>
 
                 <div class="col-lg-2 col-md-6">
                     <h5 class="text-white fw-bold mb-3 fs-6 text-uppercase">Mitologia</h5>
                     <ul class="list-unstyled text-mv-muted small d-flex flex-column gap-2 mb-0">
-                        <li><a href="{{ url_for('detalhes_mito', mito_id=1) }}" class="text-decoration-none text-mv-muted">O caos</a></li>
-                        <li><a href="{{ url_for('detalhes_mito', mito_id=2) }}" class="text-decoration-none text-mv-muted">Urano e os Titãs</a></li>
-                        <li><a href="{{ url_for('detalhes_mito', mito_id=3) }}" class="text-decoration-none text-mv-muted">Ascensão de Cronos</a></li>
-                        <li><a href="{{ url_for('detalhes_mito', mito_id=4) }}" class="text-decoration-none text-mv-muted">Cronos devora seus filhos</a></li>
+                        <li><a href="{{ url_for('mitos.detalhes_mito', mito_id=1) }}" class="text-decoration-none text-mv-muted">O caos</a></li>
+                        <li><a href="{{ url_for('mitos.detalhes_mito', mito_id=2) }}" class="text-decoration-none text-mv-muted">Urano e os Titãs</a></li>
+                        <li><a href="{{ url_for('mitos.detalhes_mito', mito_id=3) }}" class="text-decoration-none text-mv-muted">Ascensão de Cronos</a></li>
+                        <li><a href="{{ url_for('mitos.detalhes_mito', mito_id=4) }}" class="text-decoration-none text-mv-muted">Cronos devora seus filhos</a></li>
                     </ul>
                 </div>
 
