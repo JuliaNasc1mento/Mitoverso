@@ -46,7 +46,7 @@ def login():
 
         if usuario and verificar_senha(usuario, form.senha.data):
             login_user(usuario)
-            return redirect(url_for("principal"))
+            return redirect(url_for("perfil.meu_perfil"))
 
         flash("E-mail ou senha incorretos.", "danger")
 
@@ -57,4 +57,4 @@ def login():
 @login_required
 def logout():
     logout_user()
-    return redirect(url_for("principal"))
+    return redirect(url_for("paginas.principal"))

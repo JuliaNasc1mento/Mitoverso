@@ -14,12 +14,10 @@ from app.services.post_service import (
 
 posts_bp = Blueprint("posts", __name__)
 
-
 def _flash_erros(form):
     for erros in form.errors.values():
         for erro in erros:
             flash(erro, "danger")
-
 
 # Página do fórum (feed)
 @posts_bp.route("/posts")
@@ -29,13 +27,11 @@ def feed():
 
     return render_template("usuario/post.html", form = PostForm(), paginacao = paginacao)
 
-
 # Página de um post com as respostas
 @posts_bp.route("/posts/<int:id_post>")
 def ver_post(id_post):
     post = db.get_or_404(Post, id_post)
     return render_template("usuario/post_detalhe.html", post = post, form = PostForm())
-
 
 @posts_bp.route("/posts/novo", methods = ["POST"])
 @login_required
@@ -49,7 +45,6 @@ def novo_post():
         _flash_erros(form)
 
     return redirect(url_for("posts.feed"))
-
 
 @posts_bp.route("/posts/<int:id_post>/responder", methods = ["POST"])
 @login_required
@@ -65,7 +60,6 @@ def responder(id_post):
 
     return redirect(url_for("posts.ver_post", id_post = post.id))
 
-
 @posts_bp.route("/posts/<int:id_post>/curtir", methods = ["POST"])
 @login_required
 def curtir(id_post):
@@ -73,7 +67,6 @@ def curtir(id_post):
     alternar_curtida(current_user, post)
 
     return redirect(destino_seguro(url_for("posts.ver_post", id_post = post.id)))
-
 
 @posts_bp.route("/posts/<int:id_post>/excluir", methods = ["POST"])
 @login_required

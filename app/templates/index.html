@@ -26,7 +26,7 @@
 
                     <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
 
-                        <a href="{{ url_for('principal') }}"
+                        <a href="{{ url_for('paginas.principal') }}"
                            class="btn btn-outline-mitoverso btn-lg px-4 py-3 rounded-3">
                             Conhecer a Plataforma
                         </a>
@@ -120,7 +120,7 @@
                                 </div>
 
                                 <a
-                                    href="{{ url_for('detalhes_mito', mito_id=mito.id) }}"
+                                    href="{{ url_for('mitos.detalhes_mito', mito_id=mito.id) }}"
                                     class="btn btn-outline-orange btn-sm w-100"
                                 >
                                     Explorar mais
@@ -155,7 +155,7 @@
             <div class="text-center mt-5">
 
                 <a
-                    href="{{ url_for('principal') }}"
+                    href="{{ url_for('paginas.principal') }}"
                     class="btn btn-outline-orange px-4 py-2 rounded-pill"
                 >
                     Ver Todos os Mitos
@@ -316,7 +316,7 @@
                             <div class="col-sm-4">
 
                                 <a
-                                    href="{{ url_for('principal') }}"
+                                    href="{{ url_for('paginas.principal') }}"
                                     class="btn btn-mitoverso btn-lg w-100">
                                     Comece Aqui!
                                 </a>

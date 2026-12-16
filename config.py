@@ -21,12 +21,25 @@ class Config:
     DB_NAME = os.getenv("DB_NAME")
     SECRET_KEY = os.getenv("SECRET_KEY", secrets.token_hex(16))
     CURRENT_DATABASE = os.getenv("CURRENT_DATABASE", "sqlite").lower()
+    TESTING = os.getenv("TESTING", "false").lower() == "true"
 
-    if CURRENT_DATABASE == "sqlite":
+    if TESTING:
+        TEST_DATABASE_PATH = BASE_DIR / "instance" / "mitoverso_test.db"
+        SQLALCHEMY_DATABASE_URI = f"sqlite:///{TEST_DATABASE_PATH}"
+
+    elif CURRENT_DATABASE == "sqlite":
         SQLALCHEMY_DATABASE_URI = f"sqlite:///{SQLITE_DATABASE_PATH}"
+
     elif CURRENT_DATABASE == "mysql":
-        SQLALCHEMY_DATABASE_URI = f"mysql+mysqlconnector://{DB_USERNAME}:{quote_plus(DB_PASSWORD)}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+        SQLALCHEMY_DATABASE_URI = (
+            f"mysql+mysqlconnector://{DB_USERNAME}:"
+            f"{quote_plus(DB_PASSWORD)}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+        )
+
     elif CURRENT_DATABASE == "postgresql":
-        SQLALCHEMY_DATABASE_URI = f"postgresql://{DB_USERNAME}:{quote_plus(DB_PASSWORD)}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+        SQLALCHEMY_DATABASE_URI = (
+            f"postgresql://{DB_USERNAME}:"
+            f"{quote_plus(DB_PASSWORD)}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+        )
 
     SQLALCHEMY_TRACK_MODIFICATIONS = False
