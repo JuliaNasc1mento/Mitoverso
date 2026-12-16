@@ -1,4 +1,3 @@
-# Importações
 from flask import Blueprint, render_template, redirect, url_for, flash, request
 from flask_login import login_required, current_user
 
@@ -12,13 +11,11 @@ from app.services.usuario_service import atualizar_perfil
 # Criação do Blueprint "perfil"
 perfil_bp = Blueprint("perfil", __name__)
 
-
 # /perfil leva para o perfil de quem está logado
 @perfil_bp.route("/perfil")
 @login_required
 def meu_perfil():
     return redirect(url_for("perfil.ver_perfil", id_usuario = current_user.id))
-
 
 # Rota da tela de perfil de qualquer usuário
 @perfil_bp.route("/perfil/<int:id_usuario>")
@@ -32,14 +29,7 @@ def ver_perfil(id_usuario):
     pagina = request.args.get("pagina", 1, type = int)
     paginacao = listar_posts_do_usuario(usuario, aba, pagina)
 
-    return render_template(
-        "usuario/perfil.html",
-        usuario = usuario,
-        aba = aba,
-        paginacao = paginacao,
-        total_posts = contar_posts(usuario)
-    )
-
+    return render_template("usuario/perfil.html", usuario = usuario, aba = aba, paginacao = paginacao, total_posts = contar_posts(usuario))
 
 @perfil_bp.route("/perfil/editar", methods = ["GET", "POST"])
 @login_required

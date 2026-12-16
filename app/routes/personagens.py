@@ -5,7 +5,6 @@ from app.models.personagem import Personagem
 
 personagens_bp = Blueprint("personagens", __name__)
 
-
 # Deuses
 @personagens_bp.route("/deuses")
 def deuses():
@@ -13,11 +12,7 @@ def deuses():
 
     personagens = buscar_por_categoria("Deuses")
 
-    return render_template(
-        "gameficacao/deusescards.html",
-        personagens=personagens
-    )
-
+    return render_template("gameficacao/deusescards.html", personagens=personagens) 
 
 # Espíritos
 @personagens_bp.route("/espiritos")
@@ -26,11 +21,7 @@ def espiritos():
 
     personagens = buscar_por_categoria("Espíritos")
 
-    return render_template(
-        "gameficacao/espiritoscards.html",
-        personagens=personagens
-    )
-
+    return render_template("gameficacao/espiritoscards.html", personagens=personagens)
 
 # Heróis
 @personagens_bp.route("/herois")
@@ -39,11 +30,7 @@ def herois():
 
     personagens = buscar_por_categoria("Heróis")
 
-    return render_template(
-        "gameficacao/heroiscards.html",
-        personagens=personagens
-    )
-
+    return render_template("gameficacao/heroiscards.html", personagens=personagens)
 
 # Monstros
 @personagens_bp.route("/monstros")
@@ -52,11 +39,7 @@ def monstros():
 
     personagens = buscar_por_categoria("Monstros")
 
-    return render_template(
-        "gameficacao/monstroscards.html",
-        personagens=personagens
-    )
-
+    return render_template("gameficacao/monstroscards.html", personagens=personagens)
 
 # Primordiais
 @personagens_bp.route("/primordiais")
@@ -65,10 +48,7 @@ def primordiais():
 
     personagens = buscar_por_categoria("Primordiais")
 
-    return render_template(
-        "gameficacao/primordiaiscards.html",
-        personagens=personagens
-    )
+    return render_template("gameficacao/primordiaiscards.html", personagens=personagens)
 
 
 # Titãs
@@ -78,11 +58,7 @@ def titas():
 
     personagens = buscar_por_categoria("Titãs")
 
-    return render_template(
-        "gameficacao/titascards.html",
-        personagens=personagens
-    )
-
+    return render_template("gameficacao/titascards.html", personagens=personagens)
 
 # Detalhes do personagem
 @personagens_bp.route("/personagem/<int:personagem_id>")
@@ -93,7 +69,4 @@ def detalhes_personagem(personagem_id):
     if personagem is None:
         abort(404)
 
-    return render_template(
-        "gameficacao/personagens.html",
-        personagem=personagem
-    )
+    return render_template("gameficacao/personagens.html", personagem=personagem)

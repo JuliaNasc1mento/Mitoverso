@@ -24,13 +24,11 @@ def seed():
     novas = cadastrar_perguntas_iniciais()
     click.echo(f"{novas} pergunta(s) nova(s) cadastrada(s).")
 
-
 # Página inicial do quiz: escolha do nível
 @quiz_bp.route("/quiz")
 def index():
     melhores = melhores_por_nivel(current_user) if current_user.is_authenticated else {}
     return render_template("quiz/index.html", niveis = NIVEIS, melhores = melhores, questoes = QUESTOES_POR_QUIZ)
-
 
 # Sorteia as perguntas do nível e mostra o quiz
 @quiz_bp.route("/quiz/<int:nivel>")
@@ -48,7 +46,6 @@ def jogar(nivel):
     session[f"quiz_{nivel}"] = [p.id for p in perguntas]
 
     return render_template("quiz/jogar.html", nivel = nivel, info = NIVEIS[nivel], perguntas = perguntas)
-
 
 # Recebe as respostas, corrige e salva a pontuação
 @quiz_bp.route("/quiz/<int:nivel>/enviar", methods = ["POST"])
@@ -79,7 +76,6 @@ def enviar(nivel):
         ultimo_nivel = max(NIVEIS)
     )
 
-
 # Ranking de usuários
 @quiz_bp.route("/quiz/ranking")
 def ranking():
@@ -101,5 +97,4 @@ def ranking():
         minha_posicao = minha_posicao,
         meus_pontos = meus_pontos,
         total_niveis = len(NIVEIS),
-        pontos_maximos = sum(n["pontos"] for n in NIVEIS.values()) * QUESTOES_POR_QUIZ
-    )
+        pontos_maximos = sum(n["pontos"] for n in NIVEIS.values()) * QUESTOES_POR_QUIZ)
