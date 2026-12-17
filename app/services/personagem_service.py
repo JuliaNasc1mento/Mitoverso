@@ -163,6 +163,69 @@ def cadastrar_personagens():
             "categoria": "Titãs",
             "descricao": "Titânide das águas e esposa de Oceano, considerada mãe dos rios e das oceânides.",
             "imagem": "img/personagens/titãs/tetis.jpeg"
+        },
+
+        {
+            'nome': 'Amaltéia',
+            'categoria': 'Espíritos',
+            'descricao': 'Cabra divina que, em uma das versões do mito, amamentou e protegeu Zeus durante sua infância em Creta.',
+            'imagem': 'img/personagens/espiritos/almateia.jpg'
+        },
+
+        {
+            'nome': 'Anfitrite',
+            'categoria': 'Espíritos',
+            'descricao': 'Divindade marinha, filha de Nereu e esposa de Poseidon, considerada rainha dos mares.',
+            'imagem': 'img/personagens/espiritos/anfitrite.jpg'
+        },
+
+        {
+            'nome': 'Calipso',
+            'categoria': 'Espíritos',
+            'descricao': 'Ninfa que vivia na ilha de Ogígia e manteve Odisseu ao seu lado durante anos, oferecendo-lhe a imortalidade.',
+            'imagem': 'img/personagens/espiritos/calipso.jpg'
+        },
+
+        {
+            'nome': 'Circe',
+            'categoria': 'Espíritos',
+            'descricao': 'Feiticeira que vivia na ilha de Eéia e transformou os companheiros de Odisseu em animais por meio de sua magia.',
+            'imagem': 'img/personagens/espiritos/circe.jpg'
+        },
+
+        {
+            'nome': 'Erínias',
+            'categoria': 'Espíritos',
+            'descricao': 'Divindades vingadoras que perseguiam aqueles que cometiam crimes graves, especialmente contra a própria família.',
+            'imagem': 'img/personagens/espiritos/erinias.jpg'
+        },
+
+        {
+            'nome': 'Eurínome',
+            'categoria': 'Espíritos',
+            'descricao': 'Oceânide, filha de Oceano e Tétis, associada às águas primordiais e às antigas divindades do Olimpo.',
+            'imagem': 'img/personagens/espiritos/euriome.jpg'
+        },
+
+        {
+            'nome': 'Melíades',
+            'categoria': 'Espíritos',
+            'descricao': 'Ninfas associadas aos freixos, árvores que, segundo a tradição, nasceram do sangue de Urano.',
+            'imagem': 'img/personagens/espiritos/meliades.jpg'
+        },
+
+        {
+            'nome': 'Métis',
+            'categoria': 'Espíritos',
+            'descricao': 'Titânide associada à sabedoria, à prudência e à astúcia. Foi a primeira esposa de Zeus e mãe de Atena.',
+            'imagem': 'img/personagens/espiritos/metis.jpg'
+        },
+
+        {
+            'nome': 'Psique',
+            'categoria': 'Espíritos',
+            'descricao': 'Jovem mortal de extraordinária beleza que, após superar diversas provações, tornou-se imortal e esposa de Eros.',
+            'imagem': 'img/personagens/espiritos/psique.jpg'
         }
 
     ]
