@@ -311,6 +311,25 @@ def cadastrar_personagens():
             'categoria': 'Deuses',
             'descricao': 'Deus dos céus, dos raios e dos trovões, considerado o rei dos deuses do Olimpo.',
             'imagem': 'img/personagens/deuses/zeus.jpg'
+        },
+
+        {
+            'nome': 'Hércules',
+            'categoria': 'Heróis',
+            'descricao': 'Herói conhecido por sua força extraordinária e pela realização dos doze trabalhos impostos por Euristeu.',
+            'imagem': 'static/img/personagens/herois/hercules.jpg'
+        },
+        {
+            'nome': 'Jasão',
+            'categoria': 'Heróis',
+            'descricao': 'Herói grego que liderou os Argonautas em busca do Velocino de Ouro.',
+            'imagem': 'static/img/personagens/herois/jasao.jpg'
+        },
+        {
+            'nome': 'Perseu',
+            'categoria': 'Heróis',
+            'descricao': 'Herói grego conhecido por derrotar a Medusa e salvar Andrômeda.',
+            'imagem': 'static/img/personagens/herois/perseu.jpg'
         }
 
     ]
