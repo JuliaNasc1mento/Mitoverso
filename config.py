@@ -38,8 +38,14 @@ class Config:
 
     elif CURRENT_DATABASE == "postgresql":
         SQLALCHEMY_DATABASE_URI = (
-            f"postgresql://{DB_USERNAME}:"
+            f"postgresql+psycopg://{DB_USERNAME}:"
             f"{quote_plus(DB_PASSWORD)}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
         )
+
+        SQLALCHEMY_ENGINE_OPTIONS = {
+        "connect_args": {
+            "prepare_threshold": None
+        }
+    }
 
     SQLALCHEMY_TRACK_MODIFICATIONS = False
