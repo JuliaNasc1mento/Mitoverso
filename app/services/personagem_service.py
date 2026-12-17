@@ -317,19 +317,19 @@ def cadastrar_personagens():
             'nome': 'Hércules',
             'categoria': 'Heróis',
             'descricao': 'Herói conhecido por sua força extraordinária e pela realização dos doze trabalhos impostos por Euristeu.',
-            'imagem': 'static/img/personagens/herois/hercules.jpg'
+            'imagem': 'img/personagens/herois/hercules.jpg'
         },
         {
             'nome': 'Jasão',
             'categoria': 'Heróis',
             'descricao': 'Herói grego que liderou os Argonautas em busca do Velocino de Ouro.',
-            'imagem': 'static/img/personagens/herois/jasao.jpg'
+            'imagem': 'img/personagens/herois/jasao.jpg'
         },
         {
             'nome': 'Perseu',
             'categoria': 'Heróis',
             'descricao': 'Herói grego conhecido por derrotar a Medusa e salvar Andrômeda.',
-            'imagem': 'static/img/personagens/herois/perseu.jpg'
+            'imagem': 'img/personagens/herois/perseu.jpg'
         }
 
     ]
