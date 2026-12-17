@@ -173,27 +173,6 @@ def cadastrar_personagens():
         },
 
         {
-            'nome': 'Anfitrite',
-            'categoria': 'Espíritos',
-            'descricao': 'Divindade marinha, filha de Nereu e esposa de Poseidon, considerada rainha dos mares.',
-            'imagem': 'img/personagens/espiritos/anfitrite.jpg'
-        },
-
-        {
-            'nome': 'Calipso',
-            'categoria': 'Espíritos',
-            'descricao': 'Ninfa que vivia na ilha de Ogígia e manteve Odisseu ao seu lado durante anos, oferecendo-lhe a imortalidade.',
-            'imagem': 'img/personagens/espiritos/calipso.jpg'
-        },
-
-        {
-            'nome': 'Circe',
-            'categoria': 'Espíritos',
-            'descricao': 'Feiticeira que vivia na ilha de Eéia e transformou os companheiros de Odisseu em animais por meio de sua magia.',
-            'imagem': 'img/personagens/espiritos/circe.jpg'
-        },
-
-        {
             'nome': 'Erínias',
             'categoria': 'Espíritos',
             'descricao': 'Divindades vingadoras que perseguiam aqueles que cometiam crimes graves, especialmente contra a própria família.',
@@ -214,19 +193,6 @@ def cadastrar_personagens():
             'imagem': 'img/personagens/espiritos/meliades.jpg'
         },
 
-        {
-            'nome': 'Métis',
-            'categoria': 'Espíritos',
-            'descricao': 'Titânide associada à sabedoria, à prudência e à astúcia. Foi a primeira esposa de Zeus e mãe de Atena.',
-            'imagem': 'img/personagens/espiritos/metis.jpg'
-        },
-
-        {
-            'nome': 'Psique',
-            'categoria': 'Espíritos',
-            'descricao': 'Jovem mortal de extraordinária beleza que, após superar diversas provações, tornou-se imortal e esposa de Eros.',
-            'imagem': 'img/personagens/espiritos/psique.jpg'
-        },
 
         {
             'nome': 'Afrodite',
