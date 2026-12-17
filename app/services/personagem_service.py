@@ -316,42 +316,42 @@ def cadastrar_personagens():
             'nome': 'Hécate',
             'categoria': 'Deuses',
             'descricao': 'Deusa da magia, da bruxaria, dos caminhos e das encruzilhadas.',
-            'imagem': 'static/img/personagens/deuses/hecate.jpg'
+            'imagem': 'img/personagens/deuses/hecate.jpg'
         },
 
         {
             'nome': 'Hermes',
             'categoria': 'Deuses',
             'descricao': 'Deus dos mensageiros, dos viajantes, do comércio e dos ladrões. Também conduzia as almas ao mundo dos mortos.',
-            'imagem': 'static/img/personagens/deuses/hermes.jpg'
+            'imagem': 'img/personagens/deuses/hermes.jpg'
         },
 
         {
             'nome': 'Héstia',
             'categoria': 'Deuses',
             'descricao': 'Deusa do lar, da família e do fogo sagrado.',
-            'imagem': 'static/img/personagens/deuses/hestia.jpg'
+            'imagem': 'img/personagens/deuses/hestia.jpg'
         },
 
         {
             'nome': 'Ilítia',
             'categoria': 'Deuses',
             'descricao': 'Deusa dos partos e protetora das mulheres durante o nascimento.',
-            'imagem': 'static/img/personagens/deuses/ilitia.jpg'
+            'imagem': 'img/personagens/deuses/ilitia.jpg'
         },
 
         {
             'nome': 'Poseidon',
             'categoria': 'Deuses',
             'descricao': 'Deus dos mares, dos terremotos e dos cavalos, irmão de Zeus e Hades.',
-            'imagem': 'static/img/personagens/deuses/poseidon.jpg'
+            'imagem': 'img/personagens/deuses/poseidon.jpg'
         },
 
         {
             'nome': 'Zeus',
             'categoria': 'Deuses',
             'descricao': 'Deus dos céus, dos raios e dos trovões, considerado o rei dos deuses do Olimpo.',
-            'imagem': 'static/img/personagens/deuses/zeus.jpg'
+            'imagem': 'img/personagens/deuses/zeus.jpg'
         }
 
     ]
