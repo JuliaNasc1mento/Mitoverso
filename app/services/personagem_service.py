@@ -226,6 +226,90 @@ def cadastrar_personagens():
             'categoria': 'Espíritos',
             'descricao': 'Jovem mortal de extraordinária beleza que, após superar diversas provações, tornou-se imortal e esposa de Eros.',
             'imagem': 'img/personagens/espiritos/psique.jpg'
+        },
+
+        {
+            'nome': 'Afrodite',
+            'categoria': 'Deuses',
+            'descricao': 'Deusa do amor, da beleza, do desejo e da fertilidade.',
+            'imagem': 'img/personagens/deuses/afrodite.jpg'
+        },
+
+        {
+            'nome': 'Anfitrite',
+            'categoria': 'Deuses',
+            'descricao': 'Deusa marinha, esposa de Poseidon e rainha dos mares.',
+            'imagem': 'img/personagens/deuses/anfitrite.jpg'
+        },
+
+        {
+            'nome': 'Apolo',
+            'categoria': 'Deuses',
+            'descricao': 'Deus da música, da profecia, da cura, da luz e das artes.',
+            'imagem': 'img/personagens/deuses/apolo.jpg'
+        },
+
+        {
+            'nome': 'Ares',
+            'categoria': 'Deuses',
+            'descricao': 'Deus da guerra, da violência e dos conflitos.',
+            'imagem': 'img/personagens/deuses/ares.jpg'
+        },
+
+        {
+            'nome': 'Ártemis',
+            'categoria': 'Deuses',
+            'descricao': 'Deusa da caça, da natureza selvagem e da proteção dos animais. Também associada à Lua.',
+            'imagem': 'img/personagens/deuses/artemis.jpg'
+        },
+
+        {
+            'nome': 'Atena',
+            'categoria': 'Deuses',
+            'descricao': 'Deusa da sabedoria, da estratégia militar, das artes e do conhecimento.',
+            'imagem': 'img/personagens/deuses/atena.jpg'
+        },
+
+        {
+            'nome': 'Deméter',
+            'categoria': 'Deuses',
+            'descricao': 'Deusa da agricultura, das colheitas e da fertilidade da terra.',
+            'imagem': 'img/personagens/deuses/demeter.jpg'
+        },
+
+        {
+            'nome': 'Dionísio',
+            'categoria': 'Deuses',
+            'descricao': 'Deus do vinho, das festas, do teatro e do êxtase.',
+            'imagem': 'img/personagens/deuses/dionisio.jpg'
+        },
+
+        {
+            'nome': 'Hades',
+            'categoria': 'Deuses',
+            'descricao': 'Deus do mundo dos mortos e governante do submundo.',
+            'imagem': 'img/personagens/deuses/hades.jpg'
+        },
+
+        {
+            'nome': 'Hefesto',
+            'categoria': 'Deuses',
+            'descricao': 'Deus do fogo, da metalurgia, da forja e dos trabalhos artesanais.',
+            'imagem': 'img/personagens/deuses/hefesto.jpg'
+        },
+
+        {
+            'nome': 'Hélio',
+            'categoria': 'Deuses',
+            'descricao': 'Deus solar que atravessava o céu diariamente conduzindo sua carruagem.',
+            'imagem': 'img/personagens/deuses/helio.jpg'
+        },
+
+        {
+            'nome': 'Hera',
+            'categoria': 'Deuses',
+            'descricao': 'Deusa do casamento, da família e da maternidade, esposa de Zeus e rainha dos deuses.',
+            'imagem': 'img/personagens/deuses/hera.jpg'
         }
 
     ]
@@ -253,9 +337,7 @@ def cadastrar_personagens():
 
 
 def buscar_por_categoria(categoria):
-    return Personagem.query.filter_by(
-        categoria=categoria
-    ).order_by(Personagem.nome.asc()).all()
+    return Personagem.query.filter_by(categoria=categoria).order_by(Personagem.nome.asc()).all()
 
 def atualizar_personagem(nome, novos_dados):
     personagem = Personagem.query.filter_by(nome=nome).first()
@@ -263,12 +345,7 @@ def atualizar_personagem(nome, novos_dados):
     if not personagem:
         return False
 
-    campos_permitidos = [
-        "nome",
-        "categoria",
-        "descricao",
-        "imagem",
-    ]
+    campos_permitidos = ["nome", "categoria", "descricao", "imagem"]
 
     for campo, valor in novos_dados.items():
         if campo in campos_permitidos:
@@ -277,3 +354,13 @@ def atualizar_personagem(nome, novos_dados):
     db.session.commit()
 
     return True
+
+def excluir_personagem(nome):
+    personagem = Personagem.query.filter_by(nome=nome).first()
+
+    if personagem:
+        db.session.delete(personagem)
+        db.session.commit()
+        return True
+
+    return False
