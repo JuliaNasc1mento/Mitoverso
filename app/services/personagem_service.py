@@ -202,13 +202,6 @@ def cadastrar_personagens():
         },
 
         {
-            'nome': 'Anfitrite',
-            'categoria': 'Deuses',
-            'descricao': 'Deusa marinha, esposa de Poseidon e rainha dos mares.',
-            'imagem': 'img/personagens/deuses/anfitrite.jpg'
-        },
-
-        {
             'nome': 'Apolo',
             'categoria': 'Deuses',
             'descricao': 'Deus da música, da profecia, da cura, da luz e das artes.',
