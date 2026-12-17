@@ -501,7 +501,7 @@ def cadastrar_personagens():
             'descricao': 'Criatura monstruosa de enorme poder, considerada uma das maiores ameaças enfrentadas por Zeus.',
             'imagem': 'img/personagens/monstros/tifao.jpg'
         },
-        
+
         {
             'nome': 'Touro de Creta',
             'categoria': 'Monstros',
@@ -532,10 +532,11 @@ def cadastrar_personagens():
         db.session.rollback()
         print(f'Erro ao cadastrar personagens: {erro}')
 
-
+# Barra de pesquisa
 def buscar_por_categoria(categoria):
     return Personagem.query.filter_by(categoria=categoria).order_by(Personagem.nome.asc()).all()
 
+# Função para atualizar personagens
 def atualizar_personagem(nome, novos_dados):
     personagem = Personagem.query.filter_by(nome=nome).first()
 
@@ -552,6 +553,7 @@ def atualizar_personagem(nome, novos_dados):
 
     return True
 
+# Função para excluir personagens
 def excluir_personagem(nome):
     personagem = Personagem.query.filter_by(nome=nome).first()
 
