@@ -319,12 +319,14 @@ def cadastrar_personagens():
             'descricao': 'Herói conhecido por sua força extraordinária e pela realização dos doze trabalhos impostos por Euristeu.',
             'imagem': 'img/personagens/herois/hercules.jpg'
         },
+
         {
             'nome': 'Jasão',
             'categoria': 'Heróis',
             'descricao': 'Herói grego que liderou os Argonautas em busca do Velocino de Ouro.',
             'imagem': 'img/personagens/herois/jasao.jpg'
         },
+        
         {
             'nome': 'Perseu',
             'categoria': 'Heróis',
