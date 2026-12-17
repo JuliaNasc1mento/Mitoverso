@@ -169,7 +169,7 @@ def cadastrar_personagens():
             'nome': 'Amaltéia',
             'categoria': 'Espíritos',
             'descricao': 'Cabra divina que, em uma das versões do mito, amamentou e protegeu Zeus durante sua infância em Creta.',
-            'imagem': 'img/personagens/espiritos/almateia.jpg'
+            'imagem': 'img/personagens/espiritos/amalteia.jpg'
         },
 
         {
