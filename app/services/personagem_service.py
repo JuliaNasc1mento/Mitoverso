@@ -310,14 +310,14 @@ def cadastrar_personagens():
             'categoria': 'Deuses',
             'descricao': 'Deusa do casamento, da família e da maternidade, esposa de Zeus e rainha dos deuses.',
             'imagem': 'img/personagens/deuses/hera.jpg'
-        }
+        },
 
         {
             'nome': 'Hécate',
             'categoria': 'Deuses',
             'descricao': 'Deusa da magia, da bruxaria, dos caminhos e das encruzilhadas.',
             'imagem': 'static/img/personagens/deuses/hecate.jpg'
-        }
+        },
 
         {
             'nome': 'Hermes',
@@ -346,7 +346,7 @@ def cadastrar_personagens():
             'descricao': 'Deus dos mares, dos terremotos e dos cavalos, irmão de Zeus e Hades.',
             'imagem': 'static/img/personagens/deuses/poseidon.jpg'
         },
-        
+
         {
             'nome': 'Zeus',
             'categoria': 'Deuses',
