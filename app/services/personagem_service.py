@@ -326,12 +326,187 @@ def cadastrar_personagens():
             'descricao': 'Herói grego que liderou os Argonautas em busca do Velocino de Ouro.',
             'imagem': 'img/personagens/herois/jasao.jpg'
         },
-        
+
         {
             'nome': 'Perseu',
             'categoria': 'Heróis',
             'descricao': 'Herói grego conhecido por derrotar a Medusa e salvar Andrômeda.',
             'imagem': 'img/personagens/herois/perseu.jpg'
+        },
+
+        {
+            'nome': 'Alcioneu',
+            'categoria': 'Monstros',
+            'descricao': 'Gigante da mitologia grega, considerado invencível enquanto permanecesse em sua terra natal.',
+            'imagem': 'img/personagens/monstros/alcioneu.jpg'
+        },
+
+        {
+            'nome': 'Arges',
+            'categoria': 'Monstros',
+            'descricao': 'Um dos três Ciclopes primordiais, conhecido por sua força e habilidade de produzir relâmpagos.',
+            'imagem': 'img/personagens/monstros/arges.jpg'
+        },
+
+        {
+            'nome': 'Aves do Lago de Estínfalo',
+            'categoria': 'Monstros',
+            'descricao': 'Aves monstruosas que habitavam o lago de Estínfalo e atacavam pessoas com suas penas metálicas.',
+            'imagem': 'img/personagens/monstros/aves_do_lago_de_estinfalo.jpg'
+        },
+
+        {
+            'nome': 'Briareu',
+            'categoria': 'Monstros',
+            'descricao': 'Um dos Hecatônquiros, gigantes com cem braços e cinquenta cabeças, conhecido por sua força extraordinária.',
+            'imagem': 'img/personagens/monstros/briareu.jpg'
+        },
+
+        {
+            'nome': 'Brontes',
+            'categoria': 'Monstros',
+            'descricao': 'Um dos três Ciclopes primordiais, associado ao trovão e à fabricação de armas divinas.',
+            'imagem': 'img/personagens/monstros/brontes.jpg'
+        },
+
+        {
+            'nome': 'Cérbero',
+            'categoria': 'Monstros',
+            'descricao': 'Cão monstruoso de múltiplas cabeças que guardava a entrada do mundo dos mortos.',
+            'imagem': 'img/personagens/monstros/cerbero.jpg'
+        },
+
+        {
+            'nome': 'Coto',
+            'categoria': 'Monstros',
+            'descricao': 'Um dos Hecatônquiros, gigantes dotados de cem braços e cinquenta cabeças.',
+            'imagem': 'img/personagens/monstros/coto.jpg'
+        },
+
+        {
+            'nome': 'Crisaor',
+            'categoria': 'Monstros',
+            'descricao': 'Ser nascido do sangue de Medusa após sua morte, irmão de Pégaso e pai de Gérion.',
+            'imagem': 'img/personagens/monstros/crisaor.jpg'
+        },
+
+        {
+            'nome': 'Delfine',
+            'categoria': 'Monstros',
+            'descricao': 'Criatura monstruosa associada à guarda dos tendões de Zeus durante o confronto com Tifão.',
+            'imagem': 'img/personagens/monstros/delfine.jpg'
+        },
+
+        {
+            'nome': 'Encélado',
+            'categoria': 'Monstros',
+            'descricao': 'Gigante que participou da Gigantomaquia, a guerra entre os Gigantes e os deuses do Olimpo.',
+            'imagem': 'img/personagens/monstros/encelado.jpg'
+        },
+
+        {
+            'nome': 'Estéropes',
+            'categoria': 'Monstros',
+            'descricao': 'Um dos três Ciclopes primordiais, associado à produção dos raios de Zeus.',
+            'imagem': 'img/personagens/monstros/esteropes.jpg'
+        },
+
+        {
+            'nome': 'Gérion',
+            'categoria': 'Monstros',
+            'descricao': 'Gigante de três corpos que possuía um rebanho de bois guardado por um cão monstruoso.',
+            'imagem': 'img/personagens/monstros/gerion.jpg'
+        },
+
+        {
+            'nome': 'Gigantes',
+            'categoria': 'Monstros',
+            'descricao': 'Seres poderosos nascidos da união entre Gaia e o sangue de Urano, que enfrentaram os deuses na Gigantomaquia.',
+            'imagem': 'img/personagens/monstros/gigantes.jpg'
+        },
+
+        {
+            'nome': 'Giges',
+            'categoria': 'Monstros',
+            'descricao': 'Um dos Hecatônquiros, criatura gigantesca com cem braços e cinquenta cabeças.',
+            'imagem': 'img/personagens/monstros/giges.jpg'
+        },
+
+        {
+            'nome': 'Hidra de Lerna',
+            'categoria': 'Monstros',
+            'descricao': 'Serpente monstruosa de várias cabeças que se regeneravam quando eram cortadas.',
+            'imagem': 'img/personagens/monstros/hidra_de_lerna.jpg'
+        },
+
+        {
+            'nome': 'Hipólito',
+            'categoria': 'Monstros',
+            'descricao': 'Personagem associado à tradição das Amazonas e às narrativas dos trabalhos de Hércules.',
+            'imagem': 'img/personagens/monstros/hipolito.jpg'
+        },
+
+        {
+            'nome': 'Javali de Erimanto',
+            'categoria': 'Monstros',
+            'descricao': 'Enorme javali selvagem capturado por Hércules durante um de seus doze trabalhos.',
+            'imagem': 'img/personagens/monstros/javali_de_erimanto.jpg'
+        },
+
+        {
+            'nome': 'Leão de Nemeia',
+            'categoria': 'Monstros',
+            'descricao': 'Leão monstruoso cuja pele era impenetrável e que foi derrotado por Hércules em seu primeiro trabalho.',
+            'imagem': 'img/personagens/monstros/leao_de_nemeia.jpg'
+        },
+
+        {
+            'nome': 'Medusa',
+            'categoria': 'Monstros',
+            'descricao': 'Uma das três Górgonas, conhecida por transformar em pedra aqueles que olhassem diretamente para seus olhos.',
+            'imagem': 'img/personagens/monstros/medusa.jpg'
+        },
+
+        {
+            'nome': 'Pégaso',
+            'categoria': 'Monstros',
+            'descricao': 'Cavalo alado nascido do sangue de Medusa, associado ao herói Belerofonte.',
+            'imagem': 'img/personagens/monstros/pegaso.jpg'
+        },
+
+        {
+            'nome': 'Píton',
+            'categoria': 'Monstros',
+            'descricao': 'Serpente monstruosa que guardava o oráculo de Delfos antes de ser derrotada por Apolo.',
+            'imagem': 'img/personagens/monstros/piton.jpg'
+        },
+
+        {
+            'nome': 'Polibotes',
+            'categoria': 'Monstros',
+            'descricao': 'Gigante que participou da Gigantomaquia e enfrentou Poseidon.',
+            'imagem': 'img/personagens/monstros/polybotes.jpg'
+        },
+
+        {
+            'nome': 'Porfírio',
+            'categoria': 'Monstros',
+            'descricao': 'Um dos mais poderosos Gigantes, que enfrentou os deuses durante a Gigantomaquia.',
+            'imagem': 'img/personagens/monstros/porfirio.jpg'
+        },
+
+        {
+            'nome': 'Tifão',
+            'categoria': 'Monstros',
+            'descricao': 'Criatura monstruosa de enorme poder, considerada uma das maiores ameaças enfrentadas por Zeus.',
+            'imagem': 'img/personagens/monstros/tifao.jpg'
+        },
+        
+        {
+            'nome': 'Touro de Creta',
+            'categoria': 'Monstros',
+            'descricao': 'Touro feroz capturado por Hércules durante um de seus doze trabalhos.',
+            'imagem': 'img/personagens/monstros/touro_de_creta.jpg'
         }
 
     ]
